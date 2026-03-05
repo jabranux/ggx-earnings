@@ -139,63 +139,63 @@ export default function ForProcessing() {
                 <div className="content-stretch flex flex-col gap-[7px] items-start justify-center leading-[normal] relative shrink-0 w-full" data-name="Rows" data-node-id="433:2679">
                   <div className="content-stretch flex flex-col font-['Poppins:Regular',sans-serif] gap-[2px] items-start justify-center not-italic relative shrink-0 w-full" data-name="Div" data-node-id="433:2680">
                     <div className="content-stretch flex items-center relative shrink-0 text-[#333] text-[16px] w-full" data-name="Total COD" data-node-id="433:2681">
-                      <p className="flex-[1_0_0] min-h-px min-w-px relative" data-node-id="433:2682">
+                      <p className="flex-[1_0_0] min-h-px min-w-px relative font-normal" data-node-id="433:2682">
                         Total COD collections
                       </p>
-                      <p className="relative shrink-0 text-right whitespace-nowrap" data-node-id="433:2683">
+                      <p className="relative shrink-0 text-right whitespace-nowrap font-normal" data-node-id="433:2683">
                         500.00
                       </p>
                     </div>
-                    <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0" data-name="Deductions" data-node-id="433:2684">
+                    <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0 w-full" data-name="Deductions" data-node-id="433:2684">
                       <div className="content-stretch flex h-[24px] items-center relative shrink-0 text-[16px] w-full" data-name="Deductions Header" data-node-id="433:2685">
-                        <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#333]" data-node-id="433:2686">
+                        <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#333] font-medium" data-node-id="433:2686">
                           Deductions
                         </p>
-                        <p className="relative shrink-0 text-[#c21f44] text-right whitespace-nowrap" data-node-id="433:2687">
+                        <p className="relative shrink-0 text-[#c21f44] text-right whitespace-nowrap font-semibold" data-node-id="433:2687">
                           -530.00
                         </p>
                       </div>
-                      <div className="content-stretch flex flex-col gap-[2px] items-start pl-[12px] relative shrink-0 text-[14px] tracking-[-0.28px] w-full" data-name="Deductions Rows" data-node-id="433:2688">
-                        <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="433:2689">
-                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf]" data-node-id="433:2690">
+                      <div className="content-stretch flex flex-col gap-[2px] items-start relative shrink-0 text-[14px] tracking-[-0.28px] w-full" data-name="Deductions Rows" data-node-id="433:2688">
+                        <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="433:2689">
+                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf] pl-[12px] font-normal" data-node-id="433:2690">
                             Shipping fee
                           </p>
-                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap" data-node-id="433:2691">
+                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap font-normal" data-node-id="433:2691">
                             80.00
                           </p>
                         </div>
-                        <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="433:2692">
-                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf]" data-node-id="433:2693">
+                        <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="433:2692">
+                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf] pl-[12px] font-normal" data-node-id="433:2693">
                             Item protection fee
                           </p>
-                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap" data-node-id="433:2694">
+                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap font-normal" data-node-id="433:2694">
                             0.00
                           </p>
                         </div>
-                        <div className="content-stretch flex items-start relative shrink-0 w-full" data-node-id="433:2695">
-                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf]" data-node-id="433:2696">
+                        <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="433:2695">
+                          <p className="flex-[1_0_0] min-h-px min-w-px relative text-[#8f9baf] pl-[12px] font-normal" data-node-id="433:2696">
                             Return fee
                           </p>
-                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap" data-node-id="433:2697">
+                          <p className="relative shrink-0 text-[#d5637d] text-right whitespace-nowrap font-normal" data-node-id="433:2697">
                             450.00
                           </p>
                         </div>
                       </div>
                     </div>
                     <div className="content-stretch flex items-center relative shrink-0 text-[#333] text-[16px] w-full" data-name="Referrals" data-node-id="433:2698">
-                      <p className="flex-[1_0_0] min-h-px min-w-px relative" data-node-id="433:2699">
+                      <p className="flex-[1_0_0] min-h-px min-w-px relative font-normal" data-node-id="433:2699">
                         Referral earnings
                       </p>
-                      <p className="relative shrink-0 text-right whitespace-nowrap" data-node-id="433:2700">
+                      <p className="relative shrink-0 text-right whitespace-nowrap font-normal" data-node-id="433:2700">
                         70.00
                       </p>
                     </div>
                   </div>
                   <div className="content-stretch flex gap-[10px] items-start justify-center relative shrink-0 text-[#333] text-[16px] w-full" data-name="Total Amount" data-node-id="433:2701">
-                    <p className="flex-[1_0_0] font-['Poppins:SemiBold',sans-serif] min-h-px min-w-px not-italic relative" data-node-id="433:2702">
+                    <p className="flex-[1_0_0] font-['Poppins:SemiBold',sans-serif] min-h-px min-w-px not-italic relative font-semibold" data-node-id="433:2702">
                       TOTAL AMOUNT
                     </p>
-                    <p className="font-['Poppins:SemiBold','Noto_Sans:SemiBold',sans-serif] relative shrink-0 text-right whitespace-nowrap" data-node-id="433:2703">
+                    <p className="font-['Poppins:SemiBold','Noto_Sans:SemiBold',sans-serif] relative shrink-0 text-right whitespace-nowrap font-semibold" data-node-id="433:2703">
                       ₱40.00
                     </p>
                   </div>
@@ -241,7 +241,7 @@ export default function ForProcessing() {
                 <div className="content-stretch flex flex-col items-center relative shrink-0 w-full">
                   <div className="bg-[#f8fcfe] content-stretch flex gap-[39px] items-center overflow-clip px-[24px] py-[16px] relative rounded-[5px] shadow-[0px_5px_15px_0px_rgba(133,166,191,0.1)] shrink-0 w-full">
                     <div className="content-stretch flex flex-col items-start justify-center leading-[0] not-italic relative shrink-0 w-[120px]">
-                      <div className="flex flex-col font-['Poppins:Regular',sans-serif] justify-center relative shrink-0 text-[#19a4df] text-[14px] tracking-[-0.28px] w-[120px]">
+                      <div className="flex flex-col font-['Poppins:Semibold',sans-serif] justify-center relative shrink-0 text-[#19a4df] text-[14px] tracking-[-0.28px] w-[120px]">
                         <p className="leading-[normal]">0237-5779-BHCG</p>
                       </div>
                       <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[#333] text-[10px] w-[150px]">
@@ -256,16 +256,16 @@ export default function ForProcessing() {
                         <p className="leading-[14px]">₱500.00</p>
                       </div>
                     </div>
-                    <div className="flex flex-col font-['Poppins:Bold','Noto_Sans:Bold',sans-serif] justify-center leading-[0] relative shrink-0 text-[#333] text-[14px] text-right w-[140px]">
+                    <div className="flex flex-col font-['Poppins:Semibold','Noto_Sans:Semibold',sans-serif] justify-center leading-[0] relative shrink-0 text-[#333] text-[14px] text-right w-[140px]">
                       <p className="leading-[normal]">₱500.00</p>
                     </div>
-                    <div className="flex flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#c21f44] text-[14px] text-right tracking-[-0.28px] w-[170px]">
+                    <div className="flex flex-col font-['Poppins:Semibold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#c21f44] text-[14px] text-right tracking-[-0.28px] w-[170px]">
                       <p className="leading-[normal]">-₱80.00</p>
                     </div>
-                    <div className="flex flex-col font-['Poppins:Bold','Noto_Sans:Bold',sans-serif] justify-center leading-[0] relative shrink-0 text-[#333] text-[14px] text-right w-[120px]">
+                    <div className="flex flex-col font-['Poppins:Semibold','Noto_Sans:Semibold',sans-serif] justify-center leading-[0] relative shrink-0 text-[#333] text-[14px] text-right w-[120px]">
                       <p className="leading-[normal]">₱420.00</p>
                     </div>
-                    <div className="bg-[#32b227] content-stretch flex items-center justify-end min-w-[120px] overflow-clip px-[8px] py-[2px] relative rounded-[5px] shrink-0 w-[120px]">
+                    <div className="bg-[#32b227] content-stretch flex items-center justify-end h-[24px] min-w-[120px] overflow-clip px-[8px] py-[2px] relative rounded-[5px] shrink-0 w-[120px]">
                       <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[14px] text-center text-white tracking-[-0.28px]">
                         <p className="leading-[normal]">Delivered</p>
                       </div>
