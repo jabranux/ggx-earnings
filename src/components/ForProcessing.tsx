@@ -213,28 +213,28 @@ export default function ForProcessing() {
                 <p className="leading-[normal]">Transactions</p>
               </div>
               <div className="content-stretch flex flex-col gap-[4px] items-start relative shrink-0 w-full">
-                <div className="bg-white content-stretch flex gap-[39px] h-[32px] items-center leading-[0] not-italic overflow-clip px-[24px] relative rounded-[5px] shrink-0 text-[#333]" data-name="Table header" data-node-id="433:2704">
-                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[12px] tracking-[-0.24px] w-[120px]" data-node-id="433:2705">
+                <div className="bg-[#f8fcfe] content-stretch flex gap-[39px] items-center overflow-clip px-[24px] py-[16px] relative rounded-[5px] shadow-[0px_5px_15px_0px_rgba(133,166,191,0.1)] shrink-0 w-full" data-name="Table header" data-node-id="433:2704">
+                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[12px] tracking-[-0.24px] w-[120px]" data-node-id="433:2705">
                     <p className="leading-[16px]">Transaction</p>
                   </div>
-                  <div className="flex flex-[1_0_0] flex-col font-['Poppins:SemiBold',sans-serif] justify-center min-h-px min-w-px relative text-[12px] tracking-[-0.24px]" data-node-id="433:2706">
+                  <div className="flex flex-[1_0_0] flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic min-h-px min-w-px relative text-[12px] tracking-[-0.24px]" data-node-id="433:2706">
                     <p className="leading-[16px]">Item</p>
                   </div>
-                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[12px] text-right tracking-[-0.24px] w-[140px]" data-node-id="433:2707">
+                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-right tracking-[-0.24px] w-[140px]" data-node-id="433:2707">
                     <p className="leading-[16px]">Total amount collected</p>
                   </div>
-                  <div className="content-stretch flex flex-col items-end justify-center relative shrink-0 text-right w-[170px]" data-node-id="433:2708">
-                    <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[12px] tracking-[-0.24px] w-full" data-node-id="433:2709">
+                  <div className="content-stretch flex flex-col items-end justify-center leading-[0] not-italic relative shrink-0 text-right w-[170px]" data-node-id="433:2708">
+                    <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[12px] tracking-[-0.24px] w-full" data-node-id="433:2709">
                       <p className="leading-[16px]">Service fees</p>
                     </div>
-                    <div className="flex flex-col font-['Poppins:Regular',sans-serif] justify-center relative shrink-0 text-[10px] tracking-[-0.2px] w-full" data-node-id="433:2710">
+                    <div className="flex flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[10px] tracking-[-0.2px] w-full" data-node-id="433:2710">
                       <p className="leading-[16px]">(Shipping and Item protection fee)</p>
                     </div>
                   </div>
-                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[12px] text-right tracking-[-0.24px] w-[120px]" data-node-id="433:2711">
+                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[12px] text-right tracking-[-0.24px] w-[120px]" data-node-id="433:2711">
                     <p className="leading-[16px]">Payout amount</p>
                   </div>
-                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center relative shrink-0 text-[12px] tracking-[-0.24px] w-[120px]" data-node-id="433:2712">
+                  <div className="flex flex-col font-['Poppins:SemiBold',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[12px] tracking-[-0.24px] w-[120px]" data-node-id="433:2712">
                     <p className="leading-[16px]">Status</p>
                   </div>
                 </div>
@@ -265,7 +265,7 @@ export default function ForProcessing() {
                     <div className="flex flex-col font-['Poppins:Bold','Noto_Sans:Bold',sans-serif] justify-center leading-[0] relative shrink-0 text-[#333] text-[14px] text-right w-[120px]">
                       <p className="leading-[normal]">₱420.00</p>
                     </div>
-                    <div className="bg-[#32b227] content-stretch flex items-center justify-end min-w-[115px] overflow-clip px-[8px] py-[2px] relative rounded-[5px] shrink-0 w-[115px]">
+                    <div className="bg-[#32b227] content-stretch flex items-center justify-end min-w-[120px] overflow-clip px-[8px] py-[2px] relative rounded-[5px] shrink-0 w-[120px]">
                       <div className="flex flex-[1_0_0] flex-col font-['Poppins:Regular',sans-serif] justify-center leading-[0] min-h-px min-w-px not-italic relative text-[14px] text-center text-white tracking-[-0.28px]">
                         <p className="leading-[normal]">Delivered</p>
                       </div>
